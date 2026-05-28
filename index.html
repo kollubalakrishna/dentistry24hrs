@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Dental Care 24 Hrs | Emergency Dentist Fresno, CA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { inter: ['Inter', 'sans-serif'] },
+                    colors: {
+                        plum: {
+                            50: '#F9F5F7', 100: '#F0E6EB', 200: '#E0CDD7', 300: '#CDA9BB',
+                            400: '#B59182', 500: '#A07A6C', 600: '#8A6558', 700: '#6F4A52',
+                            800: '#522F41', 900: '#3D2233', 950: '#2A1625',
+                        },
+                        rose: {
+                            50: '#FDF6F4', 100: '#F9EBE6', 200: '#F2D5CB', 300: '#E8B8A8',
+                            400: '#B59182', 500: '#A07A6C', 600: '#8A6558', 700: '#73534A',
+                            800: '#5C423C', 900: '#4A3632',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .header-scrolled {
+            background: rgba(255, 255, 255, 0.97) !important;
+            box-shadow: 0 1px 20px rgba(82, 47, 65, 0.08) !important;
+            backdrop-filter: blur(20px);
+        }
+
+        .header-scrolled .nav-link {
+            color: #522F41 !important;
+        }
+
+        .header-scrolled .nav-link:hover {
+            color: #B59182 !important;
+        }
+
+        .header-scrolled .logo-text {
+            color: #522F41 !important;
+        }
+
+        .header-scrolled .logo-sub {
+            color: #8A6558 !important;
+        }
+
+        .header-scrolled .header-phone {
+            color: #522F41 !important;
+        }
+
+        .header-scrolled .header-btn {
+            background: #522F41 !important;
+            color: #fff !important;
+        }
+
+        .header-scrolled .header-btn:hover {
+            background: #3D2233 !important;
+        }
+
+        .header-scrolled .services-arrow {
+            color: #522F41 !important;
+        }
+
+        /* MEGA MENU - always solid */
+        .mega-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: #ffffff;
+            box-shadow: 0 25px 50px -12px rgba(82, 47, 65, 0.18);
+            border: 1px solid #F0E6EB;
+        }
+
+        .mega-trigger:hover .mega-menu,
+        .mega-trigger.active .mega-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .mega-item:hover {
+            background: #F9F5F7;
+        }
+
+        .mega-item:hover .mega-item-icon {
+            background: #522F41;
+            transform: scale(1.08);
+        }
+
+        .mega-item:hover .mega-item-icon svg {
+            color: white;
+        }
+
+        .mega-item:hover .mega-item-title {
+            color: #522F41;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes pulse-glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(181, 145, 130, 0.3);
+            }
+
+            50% {
+                box-shadow: 0 0 40px rgba(181, 145, 130, 0.6);
+            }
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: -200% 0;
+            }
+
+            100% {
+                background-position: 200% 0;
+            }
+        }
+
+        .animate-fade-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .animate-fade-right {
+            animation: fadeInRight 0.8s ease-out forwards;
+        }
+
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .animate-pulse-glow {
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+
+        .delay-100 {
+            animation-delay: 0.1s;
+        }
+
+        .delay-200 {
+            animation-delay: 0.2s;
+        }
+
+        .delay-300 {
+            animation-delay: 0.3s;
+        }
+
+        .delay-400 {
+            animation-delay: 0.4s;
+        }
+
+        .delay-500 {
+            animation-delay: 0.5s;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .service-img-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .service-img-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(82, 47, 65, 0.15);
+        }
+
+        .service-img-card:hover .service-img {
+            transform: scale(1.08);
+        }
+
+        .service-img-card:hover .service-overlay {
+            opacity: 1;
+        }
+
+        .service-img {
+            transition: transform 0.6s ease;
+        }
+
+        .service-overlay {
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -12px rgba(82, 47, 65, 0.1);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s ease;
+        }
+
+        .faq-answer.open {
+            max-height: 300px;
+            padding-top: 12px;
+            padding-bottom: 4px;
+        }
+
+        .faq-toggle svg {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-toggle.active svg {
+            transform: rotate(180deg);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(42, 22, 37, 0.93) 0%, rgba(82, 47, 65, 0.88) 50%, rgba(111, 74, 82, 0.78) 100%);
+        }
+
+        .accent-line {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #B59182, #E8B8A8);
+            border-radius: 2px;
+        }
+
+        .btn-shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-shimmer::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        .stat-item {
+            position: relative;
+        }
+
+        .stat-item::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 1px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .stat-item:last-child::after {
+            display: none;
+        }
+
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+
+        .mobile-submenu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .mobile-submenu.open {
+            max-height: 500px;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #F9F5F7;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #B59182;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #522F41;
+        }
+
+        .dentist-card:hover .dentist-img {
+            transform: scale(1.05);
+        }
+
+        .dentist-img {
+            transition: transform 0.5s ease;
+        }
+
+        .menu-icon {
+            transition: color 0.3s ease !important;
+        }
+
+        .services-arrow {
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        .mega-trigger:hover .services-arrow {
+            transform: rotate(180deg);
+        }
+
+        .toast {
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .hero-img-wrapper {
+            position: relative;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-img-wrapper::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            border-radius: 1.5rem;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-plum-800 font-inter">
+
+    <!-- ========== STICKY HEADER ========== -->
+    <header id="mainHeader" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 lg:h-24">
+                <a href="#" class="flex-shrink-0 flex flex-col">
+                    <span
+                        class="logo-text text-xl lg:text-2xl font-bold text-white tracking-tight transition-colors duration-300">A
+                        Dental Care <span class="text-rose-400">24 Hrs</span></span>
+                    <span
+                        class="logo-sub text-[10px] lg:text-xs font-medium text-white/60 uppercase tracking-widest transition-colors duration-300">A
+                        Group of Shamlian Dental INC</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="#home"
+                        class="nav-link text-sm font-medium text-white/90 hover:text-rose-400 transition-colors duration-200">Home</a>
+                    <a href="#about"
+                        class="nav-link text-sm font-medium text-white/90 hover:text-rose-400 transition-colors duration-200">About
+                        Us</a>
+
+                    <div class="mega-trigger relative">
+                        <button
+                            class="nav-link flex items-center gap-1.5 text-sm font-medium text-white/90 hover:text-rose-400 transition-colors duration-200">
+                            Services
+                            <i data-lucide="chevron-down" class="services-arrow w-3.5 h-3.5 text-white/70"></i>
+                        </button>
+                        <div class="mega-menu absolute top-full -left-48 w-[560px] rounded-2xl p-6 mt-3">
+                            <div class="grid grid-cols-2 gap-3">
+                                <a href="#services"
+                                    class="mega-item flex items-start gap-3 p-3 rounded-xl transition-colors">
+                                    <div
+                                        class="mega-item-icon w-11 h-11 bg-red-50 rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-300">
+                                        <i data-lucide="siren" class="w-5 h-5 text-red-500 transition-colors"></i>
+                                    </div>
+                                    <div>
+                                        <div class="mega-item-title text-sm font-bold text-plum-800 transition-colors">
+                                            Emergency Dentistry</div>
+                                        <div class="text-xs text-plum-400 mt-0.5 leading-relaxed">24/7 care for
+                                            toothaches & trauma</div>
+                                    </div>
+                                </a>
+                                <a href="#services"
+                                    class="mega-item flex items-start gap-3 p-3 rounded-xl transition-colors">
+                                    <div
+                                        class="mega-item-icon w-11 h-11 bg-purple-50 rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-300">
+                                        <i data-lucide="sparkles" class="w-5 h-5 text-purple-500 transition-colors"></i>
+                                    </div>
+                                    <div>
+                                        <div class="mega-item-title text-sm font-bold text-plum-800 transition-colors">
+                                            Cosmetic Dentistry</div>
+                                        <div class="text-xs text-plum-400 mt-0.5 leading-relaxed">Veneers, whitening &
+                                            makeovers</div>
+                                    </div>
+                                </a>
+                                <a href="#services"
+                                    class="mega-item flex items-start gap-3 p-3 rounded-xl transition-colors">
+                                    <div
+                                        class="mega-item-icon w-11 h-11 bg-blue-50 rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-300">
+                                        <i data-lucide="pin" class="w-5 h-5 text-blue-500 transition-colors"></i>
+                                    </div>
+                                    <div>
+                                        <div class="mega-item-title text-sm font-bold text-plum-800 transition-colors">
+                                            Dental Implants</div>
+                                        <div class="text-xs text-plum-400 mt-0.5 leading-relaxed">Permanent tooth
+                                            replacement</div>
+                                    </div>
+                                </a>
+                                <a href="#services"
+                                    class="mega-item flex items-start gap-3 p-3 rounded-xl transition-colors">
+                                    <div
+                                        class="mega-item-icon w-11 h-11 bg-rose-50 rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-300">
+                                        <i data-lucide="stethoscope"
+                                            class="w-5 h-5 text-rose-500 transition-colors"></i>
+                                    </div>
+                                    <div>
+                                        <div class="mega-item-title text-sm font-bold text-plum-800 transition-colors">
+                                            General Dentistry</div>
+                                        <div class="text-xs text-plum-400 mt-0.5 leading-relaxed">Cleanings, fillings &
+                                            prevention</div>
+                                    </div>
+                                </a>
+                                <a href="#services"
+                                    class="mega-item flex items-start gap-3 p-3 rounded-xl transition-colors">
+                                    <div
+                                        class="mega-item-icon w-11 h-11 bg-amber-50 rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-300">
+                                        <i data-lucide="scan" class="w-5 h-5 text-amber-500 transition-colors"></i>
+                                    </div>
+                                    <div>
+                                        <div class="mega-item-title text-sm font-bold text-plum-800 transition-colors">
+                                            Root Canal Therapy</div>
+                                        <div class="text-xs text-plum-400 mt-0.5 leading-relaxed">Pain-free root canal
+                                            treatment</div>
+                                    </div>
+                                </a>
+                                <a href="#services"
+                                    class="mega-item flex items-start gap-3 p-3 rounded-xl transition-colors">
+                                    <div
+                                        class="mega-item-icon w-11 h-11 bg-teal-50 rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-300">
+                                        <i data-lucide="smile" class="w-5 h-5 text-teal-500 transition-colors"></i>
+                                    </div>
+                                    <div>
+                                        <div class="mega-item-title text-sm font-bold text-plum-800 transition-colors">
+                                            Crowns & Bridges</div>
+                                        <div class="text-xs text-plum-400 mt-0.5 leading-relaxed">Restore damaged or
+                                            missing teeth</div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="mt-4 pt-4 border-t border-plum-100 flex items-center justify-between">
+                                <span class="text-xs text-plum-400">Full range of dental services</span>
+                                <a href="#services"
+                                    class="text-xs font-semibold text-plum-800 hover:text-rose-500 flex items-center gap-1 transition-colors">
+                                    View All Services <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#dentists"
+                        class="nav-link text-sm font-medium text-white/90 hover:text-rose-400 transition-colors duration-200">Our
+                        Dentists</a>
+                    <a href="#contact"
+                        class="nav-link text-sm font-medium text-white/90 hover:text-rose-400 transition-colors duration-200">Contact</a>
+                </nav>
+
+                <div class="hidden lg:flex items-center gap-5">
+                    <a href="tel:5594384646"
+                        class="header-phone flex items-center gap-2 text-sm font-semibold text-rose-300 transition-colors duration-300">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        (559) 438-4646
+                    </a>
+                    <a href="#contact"
+                        class="header-btn btn-shimmer bg-rose-400 hover:bg-rose-500 text-plum-900 text-sm font-bold px-6 py-2.5 rounded-full transition-all duration-200 shadow-lg shadow-rose-400/25">
+                        Book Appointment
+                    </a>
+                </div>
+
+                <button id="mobileMenuBtn"
+                    class="lg:hidden p-2 rounded-lg hover:bg-white/10 transition-colors relative z-[60]">
+                    <i data-lucide="menu" class="menu-icon w-6 h-6 text-white" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Overlay -->
+    <div id="mobileOverlay" class="fixed inset-0 bg-plum-950/60 z-50 hidden opacity-0 transition-opacity duration-300">
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu"
+        class="mobile-menu fixed top-0 right-0 bottom-0 w-80 max-w-[85vw] bg-white z-[55] shadow-2xl overflow-y-auto">
+        <div class="p-6">
+            <div class="flex items-center justify-between mb-8">
+                <span class="text-lg font-bold text-plum-800">A Dental Care <span class="text-rose-400">24
+                        Hrs</span></span>
+                <button id="mobileCloseBtn" class="p-2 rounded-lg hover:bg-plum-50 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5 text-plum-700"></i>
+                </button>
+            </div>
+            <nav class="flex flex-col gap-1">
+                <a href="#home"
+                    class="mobile-nav-link text-base font-medium text-plum-700 hover:text-plum-800 hover:bg-plum-50 px-4 py-3 rounded-xl transition-all">Home</a>
+                <a href="#about"
+                    class="mobile-nav-link text-base font-medium text-plum-700 hover:text-plum-800 hover:bg-plum-50 px-4 py-3 rounded-xl transition-all">About
+                    Us</a>
+                <div>
+                    <button id="mobileServicesBtn"
+                        class="w-full flex items-center justify-between text-base font-medium text-plum-700 hover:text-plum-800 hover:bg-plum-50 px-4 py-3 rounded-xl transition-all">
+                        Services
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-plum-400 transition-transform duration-300"
+                            id="mobileServicesArrow"></i>
+                    </button>
+                    <div class="mobile-submenu pl-4" id="mobileServicesSubmenu">
+                        <a href="#services"
+                            class="mobile-nav-link flex items-center gap-3 text-sm font-medium text-plum-500 hover:text-plum-800 hover:bg-plum-50 px-4 py-2.5 rounded-lg transition-all"><i
+                                data-lucide="siren" class="w-4 h-4 text-red-400"></i> Emergency Dentistry</a>
+                        <a href="#services"
+                            class="mobile-nav-link flex items-center gap-3 text-sm font-medium text-plum-500 hover:text-plum-800 hover:bg-plum-50 px-4 py-2.5 rounded-lg transition-all"><i
+                                data-lucide="sparkles" class="w-4 h-4 text-purple-400"></i> Cosmetic Dentistry</a>
+                        <a href="#services"
+                            class="mobile-nav-link flex items-center gap-3 text-sm font-medium text-plum-500 hover:text-plum-800 hover:bg-plum-50 px-4 py-2.5 rounded-lg transition-all"><i
+                                data-lucide="pin" class="w-4 h-4 text-blue-400"></i> Dental Implants</a>
+                        <a href="#services"
+                            class="mobile-nav-link flex items-center gap-3 text-sm font-medium text-plum-500 hover:text-plum-800 hover:bg-plum-50 px-4 py-2.5 rounded-lg transition-all"><i
+                                data-lucide="stethoscope" class="w-4 h-4 text-rose-400"></i> General Dentistry</a>
+                        <a href="#services"
+                            class="mobile-nav-link flex items-center gap-3 text-sm font-medium text-plum-500 hover:text-plum-800 hover:bg-plum-50 px-4 py-2.5 rounded-lg transition-all"><i
+                                data-lucide="scan" class="w-4 h-4 text-amber-400"></i> Root Canal Therapy</a>
+                        <a href="#services"
+                            class="mobile-nav-link flex items-center gap-3 text-sm font-medium text-plum-500 hover:text-plum-800 hover:bg-plum-50 px-4 py-2.5 rounded-lg transition-all"><i
+                                data-lucide="smile" class="w-4 h-4 text-teal-400"></i> Crowns & Bridges</a>
+                    </div>
+                </div>
+                <a href="#dentists"
+                    class="mobile-nav-link text-base font-medium text-plum-700 hover:text-plum-800 hover:bg-plum-50 px-4 py-3 rounded-xl transition-all">Our
+                    Dentists</a>
+                <a href="#contact"
+                    class="mobile-nav-link text-base font-medium text-plum-700 hover:text-plum-800 hover:bg-plum-50 px-4 py-3 rounded-xl transition-all">Contact</a>
+            </nav>
+            <div class="mt-8 pt-6 border-t border-plum-100">
+                <a href="tel:5594384646" class="flex items-center gap-3 text-plum-800 font-semibold mb-4">
+                    <i data-lucide="phone" class="w-5 h-5"></i> (559) 438-4646
+                </a>
+                <a href="#contact"
+                    class="mobile-nav-link block text-center bg-plum-800 hover:bg-plum-900 text-white font-semibold py-3.5 rounded-xl transition-colors">Book
+                    Appointment</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="relative min-h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="hero.webp" alt="Dental Office"
+                class="w-full h-full object-cover">
+            <div class="hero-gradient absolute inset-0"></div>
+        </div>
+        <div class="absolute top-20 right-10 w-72 h-72 bg-rose-400/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-plum-400/5 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-0 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div>
+                    <div
+                        class="animate-fade-up opacity-0 delay-100 inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 rounded-full px-5 py-2 mb-6">
+                        <span class="w-2 h-2 bg-rose-400 rounded-full animate-pulse"></span>
+                        <span class="text-sm font-medium text-white/90">Available 24 Hours • 7 Days a Week</span>
+                    </div>
+                    <h1
+                        class="animate-fade-up opacity-0 delay-200 text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold text-white leading-[1.05] tracking-tight mb-6">
+                        Urgent Dental<br>
+                        <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-rose-300 via-rose-400 to-rose-300">Care
+                            When</span><br>
+                        You Need It
+                    </h1>
+                    <p
+                        class="animate-fade-up opacity-0 delay-300 text-lg lg:text-xl text-white/75 leading-relaxed mb-8 max-w-lg">
+                        Fresno's trusted 24-hour emergency dental care for over 35 years. Compassionate, professional
+                        treatment in a relaxed, friendly environment.
+                    </p>
+                    <div class="animate-fade-up opacity-0 delay-400 flex flex-col sm:flex-row gap-4 mb-12">
+                        <a href="#contact"
+                            class="btn-shimmer inline-flex items-center justify-center gap-2 bg-rose-400 hover:bg-rose-500 text-plum-900 font-bold px-8 py-4 rounded-full text-base transition-all duration-200 shadow-lg shadow-rose-400/30 hover:scale-105">
+                            <i data-lucide="calendar" class="w-5 h-5"></i> Book Appointment
+                        </a>
+                        <a href="tel:5594384646"
+                            class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white font-semibold px-8 py-4 rounded-full text-base transition-all duration-200 hover:scale-105">
+                            <i data-lucide="phone" class="w-5 h-5"></i> (559) 438-4646
+                        </a>
+                    </div>
+                    <div class="animate-fade-up opacity-0 delay-500 flex flex-wrap items-center gap-6">
+                        <div class="flex items-center gap-2">
+                            <div class="flex">
+                                <i data-lucide="star" class="w-4 h-4 fill-yellow-400 text-yellow-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-yellow-400 text-yellow-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-yellow-400 text-yellow-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-yellow-400 text-yellow-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-yellow-400 text-yellow-400"></i>
+                            </div>
+                            <span class="text-white/80 text-sm font-medium">4.9/5 (214 Reviews)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="bg-white/10 rounded-lg p-1.5"><i data-lucide="shield-check"
+                                    class="w-4 h-4 text-rose-400"></i></div>
+                            <span class="text-white/80 text-sm font-medium">BBB A+ Rated</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right: IMAGE instead of content box -->
+                <div class="animate-fade-right opacity-0 delay-400 hidden lg:block">
+                    <div class="hero-img-wrapper animate-float">
+                        <img src="hero_right.webp"
+                            alt="A Dental Care 24 Hrs Office" class="w-full h-[420px] object-cover rounded-3xl">
+                        <div class="absolute inset-0 bg-gradient-to-t from-plum-950/30 to-transparent rounded-3xl">
+                        </div>
+                        <!-- Floating badge on image -->
+                        <div
+                            class="absolute bottom-6 left-6 right-6 bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-4 flex items-center gap-3">
+                            <div
+                                class="w-12 h-12 bg-rose-400/30 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="phone-call" class="w-6 h-6 text-white"></i>
+                            </div>
+                            <div>
+                                <div class="text-white/70 text-xs font-medium">Emergency? Call Now</div>
+                                <div class="text-white font-bold text-lg">(559) 438-4646</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+            <i data-lucide="chevron-down" class="w-6 h-6 text-white/40"></i>
+        </div>
+    </section>
+
+
+    <!-- ========== STATS BAR ========== -->
+    <section class="relative bg-plum-800 py-8 lg:py-0 lg:h-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+            <div class="w-full grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0">
+                <div class="stat-item text-center px-4 lg:px-8">
+                    <div class="text-3xl lg:text-4xl font-extrabold text-white">35+</div>
+                    <div class="text-xs lg:text-sm text-white/50 font-medium mt-1">Years of Experience</div>
+                </div>
+                <div class="stat-item text-center px-4 lg:px-8">
+                    <div class="text-3xl lg:text-4xl font-extrabold text-white">24/7</div>
+                    <div class="text-xs lg:text-sm text-white/50 font-medium mt-1">Emergency Availability</div>
+                </div>
+                <div class="stat-item text-center px-4 lg:px-8">
+                    <div class="text-3xl lg:text-4xl font-extrabold text-white">4.9</div>
+                    <div class="text-xs lg:text-sm text-white/50 font-medium mt-1">Star Google Rating</div>
+                </div>
+                <div class="stat-item text-center px-4 lg:px-8">
+                    <div class="text-3xl lg:text-4xl font-extrabold text-white">A+</div>
+                    <div class="text-xs lg:text-sm text-white/50 font-medium mt-1">BBB Accreditation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== ABOUT US ========== -->
+    <section id="about" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div class="reveal relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="about.webp" alt="Our Dental Office"
+                            class="w-full h-[350px] lg:h-[450px] object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-plum-950/30 to-transparent"></div>
+                    </div>
+                    <div
+                        class="absolute -bottom-6 -right-4 lg:-right-8 bg-white rounded-2xl shadow-xl p-5 border border-plum-100">
+                        <div class="flex items-center gap-3">
+                            <div class="w-14 h-14 bg-plum-50 rounded-xl flex items-center justify-center"><i
+                                    data-lucide="award" class="w-7 h-7 text-plum-800"></i></div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-plum-800">35+</div>
+                                <div class="text-xs text-plum-400 font-medium">Years Serving<br>Central Valley</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-rose-100 rounded-2xl -z-10"></div>
+                </div>
+                <div class="reveal" style="transition-delay: 0.2s;">
+                    <div class="inline-flex items-center gap-2 bg-plum-50 rounded-full px-4 py-1.5 mb-4">
+                        <i data-lucide="info" class="w-3.5 h-3.5 text-plum-800"></i>
+                        <span class="text-xs font-semibold text-plum-800 uppercase tracking-wider">About Us</span>
+                    </div>
+                    <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-plum-800 leading-tight mb-2">
+                        Fresno's Most Trusted</h2>
+                    <h2
+                        class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-rose-500 leading-tight mb-6">
+                        Dental Care Provider</h2>
+                    <div class="accent-line mb-6"></div>
+                    <p class="text-plum-600 text-lg leading-relaxed mb-6">Dennis E. Shamlian DDS, MAGD, Christopher V.
+                        Shamlian, DDS, Inc. and Adrina C. Gulian, DDS, Inc. provide personalized dental care in a
+                        non-clinical environment. Our goal is to make sure you are tended to in a relaxed, friendly
+                        environment.</p>
+                    <p class="text-plum-500 leading-relaxed mb-8">We are a full-service dental office that has provided
+                        24-hour emergency dental care to the Central Valley for over 35 years. Never let financing be an
+                        issue — we have finance options available for the entire family.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-plum-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="clock" class="w-5 h-5 text-plum-800"></i></div>
+                            <span class="text-sm font-semibold text-plum-800">24/7 Availability</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-plum-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="wallet" class="w-5 h-5 text-plum-800"></i></div>
+                            <span class="text-sm font-semibold text-plum-800">Flexible Financing</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-plum-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="users" class="w-5 h-5 text-plum-800"></i></div>
+                            <span class="text-sm font-semibold text-plum-800">Family Friendly</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-plum-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="heart-handshake" class="w-5 h-5 text-plum-800"></i></div>
+                            <span class="text-sm font-semibold text-plum-800">Compassionate Care</span>
+                        </div>
+                    </div>
+                    <a href="#contact"
+                        class="inline-flex items-center gap-2 bg-plum-800 hover:bg-plum-900 text-white font-bold px-8 py-3.5 rounded-full transition-all duration-200 hover:scale-105 shadow-lg shadow-plum-800/20">
+                        Learn More About Us <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== 8 IMAGE SERVICE BOXES ========== -->
+    <section id="services" class="py-20 lg:py-28 bg-plum-50/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 bg-plum-50 rounded-full px-4 py-1.5 mb-4">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-plum-800"></i>
+                    <span class="text-xs font-semibold text-plum-800 uppercase tracking-wider">Our Services</span>
+                </div>
+                <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-plum-800 leading-tight mb-4">
+                    Comprehensive Dental<br><span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-rose-500">Care
+                        Services</span></h2>
+                <div class="accent-line mx-auto mb-6"></div>
+                <p class="text-plum-500 text-lg leading-relaxed">From emergency dentistry to cosmetic transformations,
+                    we offer a full range of dental services to meet all your needs.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-6">
+                <!-- 1 -->
+                <div class="service-img-card reveal rounded-2xl overflow-hidden cursor-pointer group relative"
+                    style="transition-delay:0.05s">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="emergency-dentistry.webp" alt="Emergency Dentistry"
+                            class="service-img w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="service-overlay absolute inset-0 bg-gradient-to-t from-plum-950/90 via-plum-950/40 to-transparent flex flex-col justify-end p-4 lg:p-5">
+                        <div class="w-10 h-10 bg-rose-400/30 rounded-xl flex items-center justify-center mb-3">
+                            <i data-lucide="siren" class="w-5 h-5 text-rose-300"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-sm lg:text-base mb-1">Emergency Dentistry</h3>
+                        <p class="text-white/60 text-xs leading-relaxed hidden lg:block">24/7 emergency care for
+                            toothaches, fractures & trauma</p>
+                    </div>
+                    <div
+                        class="absolute top-3 right-3 bg-red-500 text-white text-[10px] font-bold px-2 py-1 rounded-lg uppercase">
+                        24/7</div>
+                </div>
+                <!-- 2 -->
+                <div class="service-img-card reveal rounded-2xl overflow-hidden cursor-pointer group relative"
+                    style="transition-delay:0.1s">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="Cosmetic-Dentistry.webp"
+                            alt="Cosmetic Dentistry" class="service-img w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="service-overlay absolute inset-0 bg-gradient-to-t from-plum-950/90 via-plum-950/40 to-transparent flex flex-col justify-end p-4 lg:p-5">
+                        <div class="w-10 h-10 bg-purple-400/30 rounded-xl flex items-center justify-center mb-3">
+                            <i data-lucide="sparkles" class="w-5 h-5 text-purple-300"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-sm lg:text-base mb-1">Cosmetic Dentistry</h3>
+                        <p class="text-white/60 text-xs leading-relaxed hidden lg:block">Veneers, whitening & complete
+                            smile makeovers</p>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="service-img-card reveal rounded-2xl overflow-hidden cursor-pointer group relative"
+                    style="transition-delay:0.15s">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="dental-implants.webp" alt="Dental Implants"
+                            class="service-img w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="service-overlay absolute inset-0 bg-gradient-to-t from-plum-950/90 via-plum-950/40 to-transparent flex flex-col justify-end p-4 lg:p-5">
+                        <div class="w-10 h-10 bg-blue-400/30 rounded-xl flex items-center justify-center mb-3">
+                            <i data-lucide="pin" class="w-5 h-5 text-blue-300"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-sm lg:text-base mb-1">Dental Implants</h3>
+                        <p class="text-white/60 text-xs leading-relaxed hidden lg:block">Permanent tooth replacement
+                            solutions</p>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="service-img-card reveal rounded-2xl overflow-hidden cursor-pointer group relative"
+                    style="transition-delay:0.2s">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="General-Dentistry.webp" alt="General Dentistry"
+                            class="service-img w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="service-overlay absolute inset-0 bg-gradient-to-t from-plum-950/90 via-plum-950/40 to-transparent flex flex-col justify-end p-4 lg:p-5">
+                        <div class="w-10 h-10 bg-rose-400/30 rounded-xl flex items-center justify-center mb-3">
+                            <i data-lucide="stethoscope" class="w-5 h-5 text-rose-300"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-sm lg:text-base mb-1">General Dentistry</h3>
+                        <p class="text-white/60 text-xs leading-relaxed hidden lg:block">Cleanings, fillings &
+                            preventive care</p>
+                    </div>
+                </div>
+                <!-- 5 -->
+                <div class="service-img-card reveal rounded-2xl overflow-hidden cursor-pointer group relative"
+                    style="transition-delay:0.25s">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="emergency-dentistry.webp" alt="Root Canal Therapy"
+                            class="service-img w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="service-overlay absolute inset-0 bg-gradient-to-t from-plum-950/90 via-plum-950/40 to-transparent flex flex-col justify-end p-4 lg:p-5">
+                        <div class="w-10 h-10 bg-amber-400/30 rounded-xl flex items-center justify-center mb-3">
+                            <i data-lucide="scan" class="w-5 h-5 text-amber-300"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-sm lg:text-base mb-1">Root Canal Therapy</h3>
+                        <p class="text-white/60 text-xs leading-relaxed hidden lg:block">Pain-free root canal treatments
+                        </p>
+                    </div>
+                </div>
+                <!-- 6 -->
+                <div class="service-img-card reveal rounded-2xl overflow-hidden cursor-pointer group relative"
+                    style="transition-delay:0.3s">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="Cosmetic-Dentistry.webp" alt="Crowns & Bridges"
+                            class="service-img w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="service-overlay absolute inset-0 bg-gradient-to-t from-plum-950/90 via-plum-950/40 to-transparent flex flex-col justify-end p-4 lg:p-5">
+                        <div class="w-10 h-10 bg-teal-400/30 rounded-xl flex items-center justify-center mb-3">
+                            <i data-lucide="crown" class="w-5 h-5 text-teal-300"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-sm lg:text-base mb-1">Crowns & Bridges</h3>
+                        <p class="text-white/60 text-xs leading-relaxed hidden lg:block">Restore damaged or missing
+                            teeth</p>
+                    </div>
+                </div>
+                <!-- 7 -->
+                <div class="service-img-card reveal rounded-2xl overflow-hidden cursor-pointer group relative"
+                    style="transition-delay:0.35s">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="dental-implants.webp" alt="Teeth Whitening"
+                            class="service-img w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="service-overlay absolute inset-0 bg-gradient-to-t from-plum-950/90 via-plum-950/40 to-transparent flex flex-col justify-end p-4 lg:p-5">
+                        <div class="w-10 h-10 bg-yellow-400/30 rounded-xl flex items-center justify-center mb-3">
+                            <i data-lucide="sun" class="w-5 h-5 text-yellow-300"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-sm lg:text-base mb-1">Teeth Whitening</h3>
+                        <p class="text-white/60 text-xs leading-relaxed hidden lg:block">Professional brightening
+                            treatments</p>
+                    </div>
+                </div>
+                <!-- 8 -->
+                <div class="service-img-card reveal rounded-2xl overflow-hidden cursor-pointer group relative"
+                    style="transition-delay:0.4s">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="General-Dentistry.webp" alt="Oral Surgery"
+                            class="service-img w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="service-overlay absolute inset-0 bg-gradient-to-t from-plum-950/90 via-plum-950/40 to-transparent flex flex-col justify-end p-4 lg:p-5">
+                        <div class="w-10 h-10 bg-rose-400/30 rounded-xl flex items-center justify-center mb-3">
+                            <i data-lucide="scissors" class="w-5 h-5 text-rose-300"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-sm lg:text-base mb-1">Oral Surgery</h3>
+                        <p class="text-white/60 text-xs leading-relaxed hidden lg:block">Extractions & surgical
+                            procedures</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== URGENT CARE ========== -->
+    <section id="urgent" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div class="reveal order-2 lg:order-1">
+                    <div class="inline-flex items-center gap-2 bg-red-50 rounded-full px-4 py-1.5 mb-4">
+                        <i data-lucide="zap" class="w-3.5 h-3.5 text-red-500"></i>
+                        <span class="text-xs font-semibold text-red-600 uppercase tracking-wider">Emergency Care</span>
+                    </div>
+                    <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-plum-800 leading-tight mb-2">Expert
+                        Care for</h2>
+                    <h2
+                        class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-red-400 leading-tight mb-6">
+                        Dental Emergencies</h2>
+                    <div class="accent-line mb-6"></div>
+                    <p class="text-plum-600 text-lg leading-relaxed mb-6">Dental crises can strike at any time. We
+                        provide quick, effective relief for severe toothaches, fractured teeth, and lost fillings with
+                        compassion and long-term solutions.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-4 bg-red-50/50 rounded-2xl p-4 border border-red-100/50">
+                            <div
+                                class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="clock" class="w-5 h-5 text-red-500"></i></div>
+                            <div>
+                                <h4 class="font-bold text-plum-800 mb-1">Available 24/7</h4>
+                                <p class="text-sm text-plum-500">Weekends, holidays, and late nights.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 bg-plum-50/50 rounded-2xl p-4 border border-plum-100/50">
+                            <div
+                                class="w-10 h-10 bg-plum-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="zap" class="w-5 h-5 text-plum-800"></i></div>
+                            <div>
+                                <h4 class="font-bold text-plum-800 mb-1">Quick Relief</h4>
+                                <p class="text-sm text-plum-500">Fast diagnosis and treatment to get you out of pain.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="tel:5594384646"
+                        class="inline-flex items-center gap-2 bg-red-500 hover:bg-red-600 text-white font-bold px-8 py-4 rounded-full transition-all duration-200 hover:scale-105 shadow-lg shadow-red-500/25">
+                        <i data-lucide="phone-call" class="w-5 h-5"></i> Call for Emergency
+                    </a>
+                </div>
+                <div class="reveal order-1 lg:order-2" style="transition-delay:0.2s">
+                    <div class="relative">
+                        <div class="rounded-3xl overflow-hidden shadow-2xl">
+                            <img src="dental-emergencies.webp"
+                                alt="Emergency Dental Care" class="w-full h-[350px] lg:h-[480px] object-cover">
+                        </div>
+                        <div class="absolute top-6 left-6 bg-red-500 text-white rounded-2xl px-5 py-3 shadow-lg">
+                            <div class="flex items-center gap-2">
+                                <i data-lucide="phone-call" class="w-5 h-5"></i>
+                                <div>
+                                    <div class="text-xs font-medium opacity-80">Emergency Line</div>
+                                    <div class="font-bold text-sm">(559) 438-4646</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-red-100 rounded-2xl -z-10"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== PREVENTIVE CARE ========== -->
+    <section class="py-20 lg:py-28 bg-gradient-to-br from-plum-50/80 via-white to-rose-50/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div class="reveal relative">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="privent-care.webp"
+                            alt="Routine Dental Care" class="w-full h-[350px] lg:h-[480px] object-cover">
+                    </div>
+                    <div
+                        class="absolute -bottom-6 -right-4 lg:-right-8 bg-white rounded-2xl shadow-xl p-5 border border-plum-100">
+                        <div class="flex items-center gap-3">
+                            <div class="w-14 h-14 bg-plum-50 rounded-xl flex items-center justify-center"><i
+                                    data-lucide="shield-check" class="w-7 h-7 text-plum-800"></i></div>
+                            <div>
+                                <div class="text-lg font-extrabold text-plum-800">Preventive</div>
+                                <div class="text-xs text-plum-400 font-medium">Care First Approach</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -top-4 -right-4 w-24 h-24 bg-rose-100 rounded-2xl -z-10"></div>
+                </div>
+                <div class="reveal" style="transition-delay:0.2s">
+                    <div class="inline-flex items-center gap-2 bg-plum-50 rounded-full px-4 py-1.5 mb-4">
+                        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-plum-800"></i>
+                        <span class="text-xs font-semibold text-plum-800 uppercase tracking-wider">Preventive
+                            Care</span>
+                    </div>
+                    <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-plum-800 leading-tight mb-2">Keeping
+                        Your Smile</h2>
+                    <h2
+                        class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-rose-500 leading-tight mb-6">
+                        Healthy & Beautiful</h2>
+                    <div class="accent-line mb-6"></div>
+                    <p class="text-plum-600 text-lg leading-relaxed mb-6">We offer general dentistry in Fresno, CA, for
+                        all your routine and preventive dental needs — cleanings, fillings, and complete check-ups.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3"><i data-lucide="check"
+                                class="w-5 h-5 text-rose-400 flex-shrink-0"></i><span
+                                class="text-sm font-medium text-plum-700">Regular Cleanings</span></div>
+                        <div class="flex items-center gap-3"><i data-lucide="check"
+                                class="w-5 h-5 text-rose-400 flex-shrink-0"></i><span
+                                class="text-sm font-medium text-plum-700">Dental Fillings</span></div>
+                        <div class="flex items-center gap-3"><i data-lucide="check"
+                                class="w-5 h-5 text-rose-400 flex-shrink-0"></i><span
+                                class="text-sm font-medium text-plum-700">Complete Check-ups</span></div>
+                        <div class="flex items-center gap-3"><i data-lucide="check"
+                                class="w-5 h-5 text-rose-400 flex-shrink-0"></i><span
+                                class="text-sm font-medium text-plum-700">Gum Disease Treatment</span></div>
+                        <div class="flex items-center gap-3"><i data-lucide="check"
+                                class="w-5 h-5 text-rose-400 flex-shrink-0"></i><span
+                                class="text-sm font-medium text-plum-700">Oral Exams & X-Rays</span></div>
+                        <div class="flex items-center gap-3"><i data-lucide="check"
+                                class="w-5 h-5 text-rose-400 flex-shrink-0"></i><span
+                                class="text-sm font-medium text-plum-700">Fluoride Treatments</span></div>
+                    </div>
+                    <a href="#contact"
+                        class="inline-flex items-center gap-2 bg-plum-800 hover:bg-plum-900 text-white font-bold px-8 py-3.5 rounded-full transition-all duration-200 hover:scale-105 shadow-lg shadow-plum-800/25">
+                        Schedule Check-up <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="py-20 lg:py-28 bg-plum-800 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-rose-400/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-rose-400/5 rounded-full blur-3xl"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 bg-white/10 rounded-full px-4 py-1.5 mb-4">
+                    <i data-lucide="heart" class="w-3.5 h-3.5 text-rose-400"></i>
+                    <span class="text-xs font-semibold text-rose-300 uppercase tracking-wider">Why Choose Us</span>
+                </div>
+                <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-white leading-tight mb-4">Your Trusted
+                    Dentist<br><span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-rose-300 to-rose-400">For Every
+                        Need</span></h2>
+                <div class="accent-line mx-auto mb-6"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <div class="reveal bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-all duration-300"
+                    style="transition-delay:0.1s">
+                    <div class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center mb-5"><i
+                            data-lucide="clock" class="w-7 h-7 text-rose-400"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">24-Hour Availability</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Available around the clock, every day of the year
+                        for dental emergencies.</p>
+                </div>
+                <div class="reveal bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-all duration-300"
+                    style="transition-delay:0.2s">
+                    <div class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center mb-5"><i
+                            data-lucide="trophy" class="w-7 h-7 text-rose-400"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">35+ Years Experience</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Three decades serving the Central Valley with
+                        exceptional care.</p>
+                </div>
+                <div class="reveal bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-all duration-300"
+                    style="transition-delay:0.3s">
+                    <div class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center mb-5"><i
+                            data-lucide="graduation-cap" class="w-7 h-7 text-rose-400"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">MAGD Certified</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Fewer than 6% of dentists achieve this advanced
+                        certification.</p>
+                </div>
+                <div class="reveal bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-all duration-300"
+                    style="transition-delay:0.4s">
+                    <div class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center mb-5"><i
+                            data-lucide="smile" class="w-7 h-7 text-rose-400"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">Anxiety-Free</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Extra steps to ensure comfort and calm throughout
+                        your visit.</p>
+                </div>
+                <div class="reveal bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-all duration-300"
+                    style="transition-delay:0.5s">
+                    <div class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center mb-5"><i
+                            data-lucide="credit-card" class="w-7 h-7 text-rose-400"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">Flexible Financing</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Multiple payment options and financing for the
+                        entire family.</p>
+                </div>
+                <div class="reveal bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-all duration-300"
+                    style="transition-delay:0.6s">
+                    <div class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center mb-5"><i
+                            data-lucide="map-pin" class="w-7 h-7 text-rose-400"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">Convenient Location</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Fresno Commons with ample parking and a welcoming
+                        office.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== OUR DENTISTS ========== -->
+    <section id="dentists" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 bg-plum-50 rounded-full px-4 py-1.5 mb-4">
+                    <i data-lucide="users" class="w-3.5 h-3.5 text-plum-800"></i>
+                    <span class="text-xs font-semibold text-plum-800 uppercase tracking-wider">Our Team</span>
+                </div>
+                <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-plum-800 leading-tight mb-4">Meet Your
+                    <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-rose-500">Dentists</span>
+                </h2>
+                <div class="accent-line mx-auto mb-6"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                <div class="dentist-card reveal text-center group" style="transition-delay:0.1s">
+                    <div class="relative w-56 h-56 mx-auto mb-6 rounded-3xl overflow-hidden shadow-xl">
+                        <img src="doctor.webp"
+                            alt="Dr. Dennis E. Shamlian" class="dentist-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-plum-800 mb-1">Dr. Dennis E. Shamlian</h3>
+                    <p class="text-rose-500 font-semibold text-sm mb-3">DDS, MAGD</p>
+                    <p class="text-plum-500 text-sm leading-relaxed max-w-xs mx-auto">Founder with 35+ years experience.
+                        Mastership in the Academy of General Dentistry.</p>
+                </div>
+                <div class="dentist-card reveal text-center group" style="transition-delay:0.2s">
+                    <div class="relative w-56 h-56 mx-auto mb-6 rounded-3xl overflow-hidden shadow-xl">
+                        <img src="doctor.webp"
+                            alt="Dr. Christopher V. Shamlian" class="dentist-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-plum-800 mb-1">Dr. Christopher V. Shamlian</h3>
+                    <p class="text-rose-500 font-semibold text-sm mb-3">DDS</p>
+                    <p class="text-plum-500 text-sm leading-relaxed max-w-xs mx-auto">Compassionate approach, especially
+                        with anxious patients. Expert emergency care.</p>
+                </div>
+                <div class="dentist-card reveal text-center group" style="transition-delay:0.3s">
+                    <div class="relative w-56 h-56 mx-auto mb-6 rounded-3xl overflow-hidden shadow-xl">
+                        <img src="doctor.webp"
+                            alt="Dr. Adrina C. Gulian" class="dentist-img w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-plum-800 mb-1">Dr. Adrina C. Gulian</h3>
+                    <p class="text-rose-500 font-semibold text-sm mb-3">DDS</p>
+                    <p class="text-plum-500 text-sm leading-relaxed max-w-xs mx-auto">Personalized care with a gentle
+                        touch for every patient.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section id="testimonials" class="py-20 lg:py-28 bg-plum-50/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 bg-plum-50 rounded-full px-4 py-1.5 mb-4">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5 text-plum-800"></i>
+                    <span class="text-xs font-semibold text-plum-800 uppercase tracking-wider">Testimonials</span>
+                </div>
+                <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-plum-800 leading-tight mb-4">What Our
+                    Patients <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-rose-500">Say</span></h2>
+                <div class="accent-line mx-auto mb-6"></div>
+                <div class="flex items-center justify-center gap-3 mb-2">
+                    <div class="flex"><i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i><i
+                            data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-5 h-5 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-5 h-5 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-5 h-5 fill-yellow-400 text-yellow-400"></i></div>
+                    <span class="text-plum-800 font-bold text-lg">4.9</span><span class="text-plum-400 text-sm">from 214
+                        reviews</span>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="testimonial-card reveal bg-white rounded-2xl p-6 border border-plum-100 shadow-sm"
+                    style="transition-delay:0.1s">
+                    <div class="flex gap-1 mb-4"><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i></div>
+                    <p class="text-plum-600 text-sm leading-relaxed mb-5">"Dr Shamlian took care of an emergency
+                        toothache that happened on a weekend. So grateful! Very happy with the expertise."</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-plum-50">
+                        <div class="w-10 h-10 bg-plum-100 rounded-full flex items-center justify-center"><span
+                                class="text-sm font-bold text-plum-800">CJ</span></div>
+                        <div>
+                            <p class="text-sm font-bold text-plum-800">Cecelia J.</p>
+                            <p class="text-xs text-plum-400">13 days ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal bg-white rounded-2xl p-6 border border-plum-100 shadow-sm"
+                    style="transition-delay:0.15s">
+                    <div class="flex gap-1 mb-4"><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i></div>
+                    <p class="text-plum-600 text-sm leading-relaxed mb-5">"My son got his front tooth pushed back by a
+                        hard ball on a Saturday. Doc saved my son's tooth! 🙏🙌"</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-plum-50">
+                        <div class="w-10 h-10 bg-rose-100 rounded-full flex items-center justify-center"><span
+                                class="text-sm font-bold text-rose-700">C8</span></div>
+                        <div>
+                            <p class="text-sm font-bold text-plum-800">Cencal 8.</p>
+                            <p class="text-xs text-plum-400">about a month ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal bg-white rounded-2xl p-6 border border-plum-100 shadow-sm"
+                    style="transition-delay:0.2s">
+                    <div class="flex gap-1 mb-4"><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i></div>
+                    <p class="text-plum-600 text-sm leading-relaxed mb-5">"Phone call answered at 4:45am. Dr Shamlian
+                        was very mindful of my fear of dental work. Best dental office!"</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-plum-50">
+                        <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center"><span
+                                class="text-sm font-bold text-purple-700">CG</span></div>
+                        <div>
+                            <p class="text-sm font-bold text-plum-800">Caitlyn G.</p>
+                            <p class="text-xs text-plum-400">3 months ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal bg-white rounded-2xl p-6 border border-plum-100 shadow-sm"
+                    style="transition-delay:0.25s">
+                    <div class="flex gap-1 mb-4"><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i></div>
+                    <p class="text-plum-600 text-sm leading-relaxed mb-5">"Very professional, explained procedure
+                        clearly. Staff went over options and financings! 5 stars but give more if possible!"</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-plum-50">
+                        <div class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center"><span
+                                class="text-sm font-bold text-amber-700">RG</span></div>
+                        <div>
+                            <p class="text-sm font-bold text-plum-800">Rebecca G.</p>
+                            <p class="text-xs text-plum-400">3 months ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal bg-white rounded-2xl p-6 border border-plum-100 shadow-sm"
+                    style="transition-delay:0.3s">
+                    <div class="flex gap-1 mb-4"><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i></div>
+                    <p class="text-plum-600 text-sm leading-relaxed mb-5">"Super caring and understanding of my dental
+                        phobia! Extremely kind and gentle. Best dentist I've ever seen!"</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-plum-50">
+                        <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center"><span
+                                class="text-sm font-bold text-red-700">HD</span></div>
+                        <div>
+                            <p class="text-sm font-bold text-plum-800">Heather D.</p>
+                            <p class="text-xs text-plum-400">4 months ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal bg-white rounded-2xl p-6 border border-plum-100 shadow-sm"
+                    style="transition-delay:0.35s">
+                    <div class="flex gap-1 mb-4"><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                            class="w-4 h-4 fill-yellow-400 text-yellow-400"></i></div>
+                    <p class="text-plum-600 text-sm leading-relaxed mb-5">"Amazing for a dental crisis in the middle of
+                        the night on a weekend. Every step was explained. Healing and smiling now!"</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-plum-50">
+                        <div class="w-10 h-10 bg-teal-100 rounded-full flex items-center justify-center"><span
+                                class="text-sm font-bold text-teal-700">NB</span></div>
+                        <div>
+                            <p class="text-sm font-bold text-plum-800">Noel B.</p>
+                            <p class="text-xs text-plum-400">4 months ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== FAQ + GOOGLE MAP (50/50) ========== -->
+    <section id="faq" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 bg-plum-50 rounded-full px-4 py-1.5 mb-4">
+                    <i data-lucide="help-circle" class="w-3.5 h-3.5 text-plum-800"></i>
+                    <span class="text-xs font-semibold text-plum-800 uppercase tracking-wider">FAQ & Location</span>
+                </div>
+                <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-plum-800 leading-tight mb-4">Frequently
+                    Asked <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-rose-500">Questions</span>
+                </h2>
+                <div class="accent-line mx-auto mb-6"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Left: FAQ -->
+                <div class="reveal space-y-4" style="transition-delay:0.1s">
+                    <div class="faq-item bg-plum-50/50 rounded-2xl border border-plum-100 overflow-hidden">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 lg:p-6 text-left">
+                            <span class="text-sm lg:text-base font-semibold text-plum-800 pr-4">How does A Dental Care
+                                24 Hrs handle sudden tooth pain?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-plum-400 flex-shrink-0"></i>
+                        </button>
+                        <div class="faq-answer px-5 lg:px-6 pb-0">
+                            <p class="text-plum-500 text-sm leading-relaxed">When you call with sudden tooth pain, we
+                                assess your situation and schedule you for the earliest available appointment — often
+                                the same day. Our emergency dentists diagnose the cause and provide immediate treatment.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-plum-50/50 rounded-2xl border border-plum-100 overflow-hidden">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 lg:p-6 text-left">
+                            <span class="text-sm lg:text-base font-semibold text-plum-800 pr-4">How is pain managed
+                                during urgent dental procedures?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-plum-400 flex-shrink-0"></i>
+                        </button>
+                        <div class="faq-answer px-5 lg:px-6 pb-0">
+                            <p class="text-plum-500 text-sm leading-relaxed">We use modern anesthesia techniques and
+                                ensure you're fully numb before beginning. For anxious patients, we offer additional
+                                comfort measures and communicate throughout the process.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-plum-50/50 rounded-2xl border border-plum-100 overflow-hidden">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 lg:p-6 text-left">
+                            <span class="text-sm lg:text-base font-semibold text-plum-800 pr-4">Can a tooth be extracted
+                                during an emergency visit?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-plum-400 flex-shrink-0"></i>
+                        </button>
+                        <div class="faq-answer px-5 lg:px-6 pb-0">
+                            <p class="text-plum-500 text-sm leading-relaxed">Yes, if a tooth cannot be saved due to
+                                severe damage or infection, we can perform an emergency extraction. We always discuss
+                                options first and only recommend extraction when necessary.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-plum-50/50 rounded-2xl border border-plum-100 overflow-hidden">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 lg:p-6 text-left">
+                            <span class="text-sm lg:text-base font-semibold text-plum-800 pr-4">What is the difference
+                                between crowns and veneers?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-plum-400 flex-shrink-0"></i>
+                        </button>
+                        <div class="faq-answer px-5 lg:px-6 pb-0">
+                            <p class="text-plum-500 text-sm leading-relaxed">Crowns cover the entire tooth and restore
+                                damaged or weakened teeth. Veneers are thin shells covering only the front surface,
+                                primarily used for cosmetic improvements.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-plum-50/50 rounded-2xl border border-plum-100 overflow-hidden">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 lg:p-6 text-left">
+                            <span class="text-sm lg:text-base font-semibold text-plum-800 pr-4">Can a general dentist
+                                perform cosmetic procedures?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-plum-400 flex-shrink-0"></i>
+                        </button>
+                        <div class="faq-answer px-5 lg:px-6 pb-0">
+                            <p class="text-plum-500 text-sm leading-relaxed">Yes! Our general dentists are trained in
+                                cosmetic procedures including whitening, veneers, bonding, and smile makeovers. Dr.
+                                Shamlian's MAGD certification represents advanced training in both general and cosmetic
+                                dentistry.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Google Map -->
+                <div class="reveal" style="transition-delay:0.25s">
+                    <div
+                        class="rounded-3xl overflow-hidden shadow-xl border border-plum-100 h-full min-h-[400px] lg:min-h-0">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3189.4567890123456!2d-119.8477!3d36.8185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80945d0a5c5a5a5a%3A0x1234567890abcdef!2s7077+N+West+Ave+%23107%2C+Fresno%2C+CA+93711!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                            width="100%" height="100%" style="border:0; min-height:400px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full h-full"></iframe>
+                    </div>
+                    <div class="mt-4 flex items-center gap-3 bg-plum-50 rounded-2xl p-4 border border-plum-100">
+                        <div class="w-10 h-10 bg-plum-800 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-rose-400"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-plum-800">7077 N. West Avenue, Suite 107</p>
+                            <p class="text-xs text-plum-400">Fresno, CA 93711 — Fresno Commons</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact"
+        class="py-20 lg:py-28 bg-gradient-to-br from-plum-800 via-plum-900 to-plum-950 relative overflow-hidden">
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-rose-400/5 rounded-full blur-3xl">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 bg-white/10 rounded-full px-4 py-1.5 mb-4">
+                    <i data-lucide="calendar" class="w-3.5 h-3.5 text-rose-400"></i>
+                    <span class="text-xs font-semibold text-rose-300 uppercase tracking-wider">Get In Touch</span>
+                </div>
+                <h2 class="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-white leading-tight mb-4">Ready to
+                    Schedule<br><span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-rose-300 to-rose-400">Your
+                        Visit?</span></h2>
+                <div class="accent-line mx-auto mb-6"></div>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+                <div class="reveal space-y-6">
+                    <div
+                        class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 flex items-start gap-5 hover:bg-white/10 transition-all duration-300">
+                        <div
+                            class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-rose-400"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold mb-1">Our Location</h4>
+                            <p class="text-white/50 text-sm leading-relaxed">7077 N. West Avenue, Suite 107<br>Fresno,
+                                CA 93711<br><span class="text-rose-400 text-xs font-medium">Located in Fresno
+                                    Commons</span></p>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 flex items-start gap-5 hover:bg-white/10 transition-all duration-300">
+                        <div
+                            class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="phone" class="w-6 h-6 text-rose-400"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold mb-1">Phone Number</h4><a href="tel:5594384646"
+                                class="text-rose-400 text-lg font-semibold hover:text-rose-300 transition-colors">(559)
+                                438-4646</a>
+                            <p class="text-white/40 text-xs mt-1">Available 24/7 for emergencies</p>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 flex items-start gap-5 hover:bg-white/10 transition-all duration-300">
+                        <div
+                            class="w-14 h-14 bg-rose-400/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="mail" class="w-6 h-6 text-rose-400"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold mb-1">Email Us</h4><a href="mailto:shamliandental@gmail.com"
+                                class="text-rose-400 text-sm font-medium hover:text-rose-300 transition-colors break-all">shamliandental@gmail.com</a>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-all duration-300">
+                        <div class="flex items-center gap-3 mb-4"><i data-lucide="clock"
+                                class="w-5 h-5 text-rose-400"></i>
+                            <h4 class="text-white font-bold">Office Hours</h4>
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between"><span class="text-white/50">24/7 Support</span><span
+                                    class="text-white/80 font-medium">By Appointment</span></div>
+                            
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-white/10">
+                            <p class="text-rose-400 text-xs font-semibold flex items-center gap-2"><i data-lucide="info"
+                                    class="w-3.5 h-3.5"></i>Emergency services available 24/7</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal" style="transition-delay:0.2s">
+                    <form id="contactForm" class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8">
+                        <h3 class="text-xl font-bold text-white mb-6">Request an Appointment</h3>
+                        <div class="space-y-5">
+                            <div>
+                                <label class="block text-white/60 text-sm font-medium mb-2">Full Name *</label>
+                                <input type="text" required
+                                    class="w-full bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/30 text-sm focus:outline-none focus:border-rose-400 focus:ring-1 focus:ring-rose-400 transition-colors"
+                                    placeholder="John Doe">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-white/60 text-sm font-medium mb-2">Phone *</label>
+                                    <input type="tel" required
+                                        class="w-full bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/30 text-sm focus:outline-none focus:border-rose-400 focus:ring-1 focus:ring-rose-400 transition-colors"
+                                        placeholder="(559) 000-0000">
+                                </div>
+                                <div>
+                                    <label class="block text-white/60 text-sm font-medium mb-2">Email</label>
+                                    <input type="email"
+                                        class="w-full bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/30 text-sm focus:outline-none focus:border-rose-400 focus:ring-1 focus:ring-rose-400 transition-colors"
+                                        placeholder="email@example.com">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-white/60 text-sm font-medium mb-2">Service Needed</label>
+                                <select
+                                    class="w-full bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white/70 text-sm focus:outline-none focus:border-rose-400 focus:ring-1 focus:ring-rose-400 transition-colors appearance-none cursor-pointer">
+                                    <option value="" class="bg-plum-900">Select a service</option>
+                                    <option value="emergency" class="bg-plum-900">Emergency Dentistry</option>
+                                    <option value="cosmetic" class="bg-plum-900">Cosmetic Dentistry</option>
+                                    <option value="implants" class="bg-plum-900">Dental Implants</option>
+                                    <option value="general" class="bg-plum-900">General Dentistry</option>
+                                    <option value="cleaning" class="bg-plum-900">Teeth Cleaning</option>
+                                    <option value="other" class="bg-plum-900">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-white/60 text-sm font-medium mb-2">Message</label>
+                                <textarea rows="4"
+                                    class="w-full bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/30 text-sm focus:outline-none focus:border-rose-400 focus:ring-1 focus:ring-rose-400 transition-colors resize-none"
+                                    placeholder="Tell us about your dental needs..."></textarea>
+                            </div>
+                            <button type="submit"
+                                class="btn-shimmer w-full bg-rose-400 hover:bg-rose-500 text-plum-900 font-bold py-4 rounded-xl transition-all duration-200 shadow-lg shadow-rose-400/25 flex items-center justify-center gap-2">
+                                <i data-lucide="send" class="w-4 h-4"></i> Send Request
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== TRUST BAR ========== -->
+    <section class="py-16 bg-white border-t border-plum-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+                <div class="flex items-center gap-4">
+                    <div class="w-16 h-16 bg-plum-800 rounded-2xl flex items-center justify-center"><span
+                            class="text-white font-extrabold text-lg">BBB</span></div>
+                    <div>
+                        <p class="text-sm font-bold text-plum-800">BBB Accredited Business</p>
+                        <p class="text-xs text-plum-400">A+ Rating</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div
+                        class="w-16 h-16 bg-white border-2 border-plum-200 rounded-2xl flex items-center justify-center">
+                        <span class="text-2xl font-extrabold text-plum-800">G</span></div>
+                    <div>
+                        <div class="flex items-center gap-1 mb-0.5"><i data-lucide="star"
+                                class="w-3.5 h-3.5 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                                class="w-3.5 h-3.5 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                                class="w-3.5 h-3.5 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                                class="w-3.5 h-3.5 fill-yellow-400 text-yellow-400"></i><i data-lucide="star"
+                                class="w-3.5 h-3.5 fill-yellow-400 text-yellow-400"></i></div>
+                        <p class="text-sm font-bold text-plum-800">4.9 / 5 — 214 Reviews</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-16 h-16 bg-plum-50 rounded-2xl flex items-center justify-center"><i
+                            data-lucide="clock" class="w-7 h-7 text-plum-800"></i></div>
+                    <div>
+                        <p class="text-sm font-bold text-plum-800">24/7 Emergency Care</p>
+                        <p class="text-xs text-plum-400">Since 1989</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-plum-950 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 lg:gap-12 pb-12 border-b border-white/10">
+                <div class="col-span-2 md:col-span-4 lg:col-span-2">
+                    <a href="#" class="inline-block mb-4"><span class="text-2xl font-bold text-white tracking-tight">A
+                            Dental Care <span class="text-rose-400">24 Hrs</span></span></a>
+                    <p class="text-white/40 text-sm leading-relaxed mb-6 max-w-sm">Providing personalized 24-hour
+                        emergency and routine dental care to Fresno and the Central Valley for over 35 years.</p>
+                    <div class="flex items-center gap-3">
+                        <a href="#"
+                            class="w-10 h-10 bg-white/5 hover:bg-rose-400/20 border border-white/10 rounded-xl flex items-center justify-center transition-all group"><svg
+                                class="w-4 h-4 text-white/50 group-hover:text-rose-400 transition-colors"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/5 hover:bg-rose-400/20 border border-white/10 rounded-xl flex items-center justify-center transition-all group"><svg
+                                class="w-4 h-4 text-white/50 group-hover:text-rose-400 transition-colors"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/5 hover:bg-rose-400/20 border border-white/10 rounded-xl flex items-center justify-center transition-all group"><svg
+                                class="w-4 h-4 text-white/50 group-hover:text-rose-400 transition-colors"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 3.993L9 16z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-5">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-white/40 hover:text-rose-400 text-sm transition-colors">Home</a>
+                        </li>
+                        <li><a href="#about" class="text-white/40 hover:text-rose-400 text-sm transition-colors">About
+                                Us</a></li>
+                        <li><a href="#services"
+                                class="text-white/40 hover:text-rose-400 text-sm transition-colors">Services</a></li>
+                        <li><a href="#dentists" class="text-white/40 hover:text-rose-400 text-sm transition-colors">Our
+                                Dentists</a></li>
+                        <li><a href="#contact"
+                                class="text-white/40 hover:text-rose-400 text-sm transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-5">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#services"
+                                class="text-white/40 hover:text-rose-400 text-sm transition-colors">Emergency
+                                Dentistry</a></li>
+                        <li><a href="#services"
+                                class="text-white/40 hover:text-rose-400 text-sm transition-colors">Cosmetic
+                                Dentistry</a></li>
+                        <li><a href="#services"
+                                class="text-white/40 hover:text-rose-400 text-sm transition-colors">Dental Implants</a>
+                        </li>
+                        <li><a href="#services"
+                                class="text-white/40 hover:text-rose-400 text-sm transition-colors">General
+                                Dentistry</a></li>
+                        <li><a href="#faq" class="text-white/40 hover:text-rose-400 text-sm transition-colors">FAQ</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-5">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2"><i data-lucide="map-pin"
+                                class="w-4 h-4 text-rose-400 mt-0.5 flex-shrink-0"></i><span
+                                class="text-white/40 text-sm">7077 N. West Ave, Suite 107, Fresno, CA 93711</span></li>
+                        <li class="flex items-center gap-2"><i data-lucide="phone"
+                                class="w-4 h-4 text-rose-400 flex-shrink-0"></i><a href="tel:5594384646"
+                                class="text-white/40 hover:text-rose-400 text-sm transition-colors">(559) 438-4646</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i data-lucide="mail"
+                                class="w-4 h-4 text-rose-400 flex-shrink-0"></i><a
+                                href="mailto:shamliandental@gmail.com"
+                                class="text-white/40 hover:text-rose-400 text-sm transition-colors break-all">shamliandental@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-white/30 text-xs">© 2025 A Dental Care 24 Hrs — A Group of Shamlian Dental INC. All
+                    rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="text-white/30 hover:text-white/50 text-xs transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-white/30 hover:text-white/50 text-xs transition-colors">Terms of Service</a>
+                    <a href="#" class="text-white/30 hover:text-white/50 text-xs transition-colors">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- TOAST -->
+    <div id="toast"
+        class="toast fixed bottom-6 right-6 z-50 bg-plum-800 text-white rounded-2xl px-6 py-4 shadow-2xl flex items-center gap-3 max-w-sm">
+        <div class="w-8 h-8 bg-rose-400/20 rounded-full flex items-center justify-center flex-shrink-0"><i
+                data-lucide="check" class="w-4 h-4 text-rose-400"></i></div>
+        <div>
+            <p class="font-bold text-sm">Request Sent!</p>
+            <p class="text-xs text-white/70">We'll contact you shortly.</p>
+        </div>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop"
+        class="fixed bottom-6 left-6 z-50 w-12 h-12 bg-plum-800 hover:bg-rose-400 hover:text-plum-900 text-white rounded-full shadow-xl flex items-center justify-center transition-all duration-300 opacity-0 translate-y-4 pointer-events-none">
+        <i data-lucide="chevron-up" class="w-5 h-5"></i>
+    </button>
+
+
+    <script>
+        lucide.createIcons();
+
+        // ===== STICKY HEADER + MOBILE TOGGLE COLOR FIX =====
+        const header = document.getElementById('mainHeader');
+        const menuIcon = document.getElementById('menuIcon');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 80) {
+                header.classList.add('header-scrolled');
+                menuIcon.style.color = '#522F41';
+            } else {
+                header.classList.remove('header-scrolled');
+                menuIcon.style.color = '#ffffff';
+            }
+        });
+
+        // ===== MOBILE MENU =====
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function openMobileMenu() {
+            mobileMenu.classList.add('open');
+            mobileOverlay.classList.remove('hidden');
+            setTimeout(() => mobileOverlay.style.opacity = '1', 10);
+            document.body.style.overflow = 'hidden';
+        }
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('open');
+            mobileOverlay.style.opacity = '0';
+            setTimeout(() => mobileOverlay.classList.add('hidden'), 300);
+            document.body.style.overflow = '';
+        }
+
+        mobileMenuBtn.addEventListener('click', openMobileMenu);
+        mobileCloseBtn.addEventListener('click', closeMobileMenu);
+        mobileOverlay.addEventListener('click', closeMobileMenu);
+        mobileNavLinks.forEach(link => link.addEventListener('click', closeMobileMenu));
+
+        // ===== MOBILE SERVICES SUBMENU =====
+        const mobileServicesBtn = document.getElementById('mobileServicesBtn');
+        const mobileServicesSubmenu = document.getElementById('mobileServicesSubmenu');
+        const mobileServicesArrow = document.getElementById('mobileServicesArrow');
+        mobileServicesBtn.addEventListener('click', () => {
+            mobileServicesSubmenu.classList.toggle('open');
+            mobileServicesArrow.style.transform = mobileServicesSubmenu.classList.contains('open') ? 'rotate(180deg)' : 'rotate(0deg)';
+        });
+
+        // ===== MEGA MENU: close on outside click =====
+        document.addEventListener('click', (e) => {
+            const megaTrigger = document.querySelector('.mega-trigger');
+            if (megaTrigger && !megaTrigger.contains(e.target)) {
+                megaTrigger.classList.remove('active');
+            }
+        });
+
+        // ===== SCROLL REVEAL =====
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // ===== FAQ ACCORDION =====
+        document.querySelectorAll('.faq-toggle').forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const answer = toggle.nextElementSibling;
+                const isOpen = answer.classList.contains('open');
+                document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+                document.querySelectorAll('.faq-toggle').forEach(t => t.classList.remove('active'));
+                if (!isOpen) { answer.classList.add('open'); toggle.classList.add('active'); }
+            });
+        });
+
+        // ===== CONTACT FORM =====
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const toast = document.getElementById('toast');
+            toast.classList.add('show');
+            e.target.reset();
+            setTimeout(() => toast.classList.remove('show'), 4000);
+        });
+
+        // ===== BACK TO TOP =====
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 600) {
+                backToTopBtn.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+                backToTopBtn.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+                backToTopBtn.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
+            }
+        });
+        backToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if (target) {
+                    e.preventDefault();
+                    const headerHeight = header.offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
